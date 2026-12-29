@@ -1,0 +1,104 @@
+.recentCard p {
+  display: grid;
+  grid-template-columns: minmax(210px, 1.45fr) .55fr .72fr .72fr;
+  align-items: center;
+  gap: 18px;
+  min-height: 50px;
+  padding: 8px 0;
+}
+
+.recentCard p > b,
+.recentCard p > em,
+.recentCard p > time {
+  text-align: center;
+}
+
+.recentCard p > time {
+  justify-self: end;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.statCard {
+  padding: 24px;
+}
+
+.statCard span {
+  display: block;
+  color: #3f4c45;
+}
+
+.statCard strong {
+  display: block;
+  margin-top: 14px;
+  font-size: 34px;
+}
+
+.dashboardGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 22px;
+}
+
+.chartCard,
+.recentCard {
+  padding: 26px;
+}
+
+.chartWrap {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.donut {
+  width: 178px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(#df2119 0 29%, #ff9500 29% 69%, #0b812e 69% 100%);
+  position: relative;
+}
+
+.donut::after {
+  content: '';
+  position: absolute;
+  inset: 44px;
+  border-radius: 50%;
+  background: white;
+}
+
+.legend i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin-right: 8px;
+  border-radius: 2px;
+}
+
+.highBg {
+  background: #df2119;
+}
+
+.mediumBg {
+  background: #ff9500;
+}
+
+.lowBg {
+  background: #0b812e;
+}
+
+.recentCard em {
+  font-style: normal;
+  font-weight: 800;
+}
+
+.recentCard time {
+  color: #111;
+}

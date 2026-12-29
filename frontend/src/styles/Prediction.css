@@ -1,0 +1,148 @@
+.predictPage {
+  display: grid;
+  grid-template-columns: minmax(0, 990px) 345px;
+  justify-content: center;
+  gap: 34px;
+  padding: 38px 5vw;
+}
+
+.formPanel {
+  padding: 27px 40px 32px;
+}
+
+.formPanel > p {
+  margin: 0;
+  color: #4f5c55;
+}
+
+.predictGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 30px;
+  margin-top: 25px;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #ccd6cf;
+  border-radius: 6px;
+  background: white;
+}
+
+.fullField {
+  grid-column: 1 / -1;
+}
+
+.controlWithIcon {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-left: 13px;
+  border: 1px solid #ccd6cf;
+  border-radius: 6px;
+  background: white;
+}
+
+.controlWithIcon svg {
+  flex: 0 0 auto;
+  color: #52616a;
+  font-size: 16px;
+}
+
+.controlWithIcon input,
+.controlWithIcon select {
+  height: 40px;
+  flex: 1;
+  min-width: 0;
+  padding-left: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+.readOnlyControl {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 13px;
+  border: 1px solid #cddbd2;
+  border-radius: 6px;
+  color: #101b14;
+  background: linear-gradient(100deg, #f4fbf4, #f9fcf9);
+}
+
+.readOnlyControl svg {
+  color: #84938a;
+}
+
+.rangeRow {
+  display: grid;
+  grid-template-columns: 1fr 24px;
+  align-items: center;
+  gap: 14px;
+}
+
+.rangeRow b {
+  text-align: right;
+}
+
+.submit {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.tips {
+  align-self: start;
+  padding: 30px 25px 16px;
+  background: linear-gradient(140deg, #fafff9, #f6fcf6);
+}
+
+.tips h2 {
+  margin: 0 0 24px;
+  color: #08772b;
+  font-size: 20px;
+}
+
+.tips p {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin: 0 0 23px;
+  line-height: 1.45;
+}
+
+.tipNote {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 9px;
+  align-items: center;
+  margin-top: 28px;
+  padding: 16px;
+  border: 1px solid #f1d487;
+  border-radius: 8px;
+  color: #302916;
+  background: #fff9e9;
+  line-height: 1.45;
+}
+
+.tipNote svg {
+  color: #eeaf16;
+  font-size: 20px;
+}
+
+.tips svg {
+  color: #0b7b2e;
+  font-size: 22px;
+}

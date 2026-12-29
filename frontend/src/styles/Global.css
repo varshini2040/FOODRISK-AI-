@@ -1,0 +1,149 @@
+:root {
+  color: #0f1612;
+  background: #f7f8f7;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f7f8f7;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.detailsTitle .productThumb img { width: 48px; height: 48px; }
+
+.primary {
+  color: white;
+  background: linear-gradient(#11933a, #08792b);
+  box-shadow: 0 8px 18px rgba(8, 121, 43, 0.18);
+}
+
+.outline {
+  color: white;
+  border: 1px solid white;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.smartCard,
+.formPanel,
+.tips,
+.riskCard,
+.summaryCard,
+.recommendations,
+.statCard,
+.chartCard,
+.recentCard,
+.tableCard,
+.aboutPage {
+  border: 1px solid #dde3dd;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 16px 46px rgba(24, 32, 28, 0.08);
+}
+
+.formPanel h1,
+.resultPage h1,
+.dashboardPage h1,
+.historyPage h1,
+.aboutPage h1 {
+  margin: 0 0 9px;
+  font-size: 30px;
+  letter-spacing: 0;
+}
+
+input[type='range'] {
+  accent-color: #0b7b2e;
+}
+
+.formError {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #c51d16;
+  font-weight: 600;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.68;
+}
+
+.resultPage,
+.dashboardPage,
+.historyPage {
+  padding: 34px 6vw;
+}
+
+.summaryCard h2,
+.recommendations h2,
+.chartCard h2,
+.recentCard h2 {
+  margin: 0 0 18px;
+}
+
+.summaryCard p,
+.recentCard p {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #edf0ed;
+}
+
+.centerButton {
+  display: flex;
+  width: fit-content;
+  margin: 28px auto 0;
+}
+
+.high {
+  color: #df2119;
+}
+
+.medium {
+  color: #ef8b00;
+}
+
+.low {
+  color: #0b812e;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 17px 24px;
+  border-bottom: 1px solid #edf0ed;
+  text-align: left;
+}
+
+th {
+  font-weight: 800;
+}
+
+.eyebrow {
+  color: #08772b;
+  font-size: 13px;
+  font-weight: 800;
+}

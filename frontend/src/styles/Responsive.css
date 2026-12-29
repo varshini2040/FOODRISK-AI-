@@ -1,0 +1,65 @@
+@media (max-width: 900px) {
+  .header {
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    height: auto;
+    padding: 14px;
+  }
+
+  nav {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+
+  .profile {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .hero {
+    margin: 0;
+  }
+
+  .heroContent,
+  .predictPage,
+  .resultGrid,
+  .dashboardGrid,
+  .chartWrap,
+  .aboutHero,
+  .aboutCards {
+    grid-template-columns: 1fr;
+  }
+
+  .heroContent {
+    padding: 34px 22px;
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+  .predictGrid,
+  .statsGrid,
+  .recommendations {
+    grid-template-columns: 1fr;
+  }
+
+  .recentCard p { grid-template-columns: minmax(140px, 1.3fr) .55fr .65fr .8fr; gap: 8px; }
+  .detailsGrid { grid-template-columns: 1fr; }.detailsGrid p:nth-child(odd) { border-right: 0; }.detailsGrid p:nth-last-child(-n + 2) { border-bottom: 1px solid #e8eeea; }.detailsGrid p:last-child { border-bottom: 0; }.detailsRisk { grid-template-columns: 1fr auto; }.detailsRisk b { grid-column: 1 / -1; }
+
+  .aboutPage { margin: 0 20px; padding-top: 28px; }
+  .aboutVisual { min-height: 390px; }
+  .aboutBenefits { flex-wrap: wrap; gap: 18px; }
+  .aboutCards > article { min-height: auto; }
+
+  table {
+    min-width: 760px;
+  }
+}

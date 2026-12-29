@@ -1,0 +1,77 @@
+.primary,
+.outline,
+.viewButton {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 5px;
+  padding: 0 24px;
+  font-weight: 700;
+}
+
+.productThumb {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  gap: 10px;
+  color: #101810;
+  font-weight: 500;
+}
+
+.productThumb img {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  border: 1px solid #d8e5da;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #eaf5eb;
+}
+
+.productThumb > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tableCard {
+  margin-top: 24px;
+  overflow-x: auto;
+}
+
+td .productThumb img {
+  width: 38px;
+  height: 38px;
+}
+
+.viewButton {
+  min-height: 32px;
+  padding: 0 18px;
+  color: white;
+  background: #08772b;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.pagination button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #dde3dd;
+  border-radius: 5px;
+  background: white;
+}
+
+.pagination .current {
+  color: white;
+  background: #08772b;
+}
